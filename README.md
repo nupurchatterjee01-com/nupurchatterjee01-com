@@ -1,16 +1,30 @@
-## Hi there 👋
 
-<!--
-**nupurchatterjee01-com/nupurchatterjee01-com** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Nupur Chatterjee 👋
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
+Aspiring Data Analyst skilled in SQL, Python, Excel, and Power BI. Passionate about transforming raw data into meaningful insights and solving business problems through data analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Goal
+To become a professional Data Analyst and build data-driven solutions for business decision-making.
+
+## 🛠️ Tools & Technologies
+- SQL
+- Python
+- Excel
+- Power BI
+- MySQL
+- Git & GitHub
+
+## 🚀 Currently Working On
+- SQL Projects
+- Python EDA Projects
+- Power BI Dashboards
+- Building an industry-ready portfolio
+
+## 📂 Projects
+- Commodity Retail Price Analysis
+- Supply Chain SQL Analysis
+
+## 📫 Connect With Me
+- Email: nupurchatterjee01@gamil.com
+- LinkedIn: https: https://www.linkedin.com/in/nupur-chatterjee/
